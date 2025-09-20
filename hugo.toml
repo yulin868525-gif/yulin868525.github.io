@@ -1,0 +1,8 @@
+baseURL = 'https://example.org/'
+languageCode = 'zh-cn'
+title = '我的Hugo网站'
+theme = 'ananke'  # 确保这里只有一个 theme 配置，并且格式正确
+
+[params]
+  # 这里可以添加你的自定义参数
+  # exampleParam = "some value"
